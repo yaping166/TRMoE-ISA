@@ -55,13 +55,6 @@ CUDA_VISIBLE_DEVICES=0 python main.py \
   --do_predict
 ```
 
-## Important Arguments
-
-- `--num_experts`: number of experts per MoE layer.
-- `--top_k`: top-k experts selected per sample.
-- `--encoder_moe_layers`, `--decoder_moe_layers`: block indices that adopt MoE FFNs.
-- `--task_embedding_dim`, `--router_hidden_dim`: task router size.
-- `--lambda_sep`: weight of the task-separated routing objective.
 
 ## Citation
 
