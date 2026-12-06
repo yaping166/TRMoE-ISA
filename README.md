@@ -21,7 +21,7 @@ utils.py                    seed, layer-list parsing, decoding, disk cleanup
 
 ## Data
 
-We follow the implicit sentiment dataset splits of [SCAPT-ABSA](https://github.com/Tribleave/SCAPT-ABSA).
+We follow the implicit sentiment dataset splits of [SCAPT-ABSA](https://github.com/Tribleave/SCAPT-ABSA). The preprocessed data is coming soon.
 
 
 ## Environment
