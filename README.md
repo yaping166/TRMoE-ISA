@@ -11,10 +11,10 @@ run.py                      data + model + trainer
 modules/
   ffn_moe.py                task-routed FFN-MoE
   trainer.py                Seq2SeqTrainer subclass, collator, best-model callback
-isa_data/
-  isa.py                    dataset conversion, prompts, tokenization
-  metrics.py                polarity / implicit / rationale metrics
-utils.py                    seed, layer-list parsing, decoding, disk cleanup
+isa/
+  dataset.py                    dataset conversion, prompts, tokenization
+  metrics.py                task metrics
+utils.py                    layer-list parsing, decoding, disk cleanup
 ```
 
 
