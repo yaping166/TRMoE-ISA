@@ -63,7 +63,7 @@ def build_arg_parser():
     )
     parser.add_argument("--bf16", type=int, choices=[0, 1], default=1)
 
-    parser.add_argument("--seed", type=int, default=21,
+    parser.add_argument("--seed", type=int, default=84,
                         help="Random seed for Python, NumPy and PyTorch.")
     return parser
 
