@@ -1,0 +1,5247 @@
+[
+  {
+    "text": "Boot time is super fast, around anywhere from 35 seconds to 1 minute.",
+    "labels": [
+      {
+        "term": "Boot time",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "tech support would not fix the problem unless I bought your plan for $150 plus.",
+    "labels": [
+      {
+        "term": "tech support",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Set up was easy.",
+    "labels": [
+      {
+        "term": "Set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Did not enjoy the new Windows 8 and touchscreen functions.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "touchscreen functions",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Other than not being a fan of click pads (industry standard these days) and the lousy internal speakers, it's hard for me to find things about this notebook I don't like, especially considering the $350 price tag.",
+    "labels": [
+      {
+        "term": "internal speakers",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "price tag",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "click pads",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "No installation disk (DVD) is included.",
+    "labels": [
+      {
+        "term": "installation disk (DVD)",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It's fast, light, and simple to use.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Works well, and I am extremely happy to be back to an apple OS.",
+    "labels": [
+      {
+        "term": "Works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "apple OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Sure it's not light and slim but the features make up for it 100%.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am pleased with the fast log on, speedy WiFi connection and the long battery life (>6 hrs).",
+    "labels": [
+      {
+        "term": "log on",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "WiFi connection",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Apple engineers have not yet discovered the delete key.",
+    "labels": [
+      {
+        "term": "delete key",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Made interneting (part of my business) very difficult to maintain.",
+    "labels": [
+      {
+        "term": "interneting",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Luckily, for all of us contemplating the decision, the Mac Mini is priced just right.",
+    "labels": [
+      {
+        "term": "priced",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Super light, super sexy and everything just works.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Only problem that I had was that the track pad was not very good for me, I only had a problem once or twice with it, But probably my computer was a bit defective.",
+    "labels": [
+      {
+        "term": "track pad",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is super fast and has outstanding graphics.",
+    "labels": [
+      {
+        "term": "graphics",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "But the mountain lion is just too slow.",
+    "labels": [
+      {
+        "term": "mountain lion",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Strong build though which really adds to its durability.",
+    "labels": [
+      {
+        "term": "durability",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "build",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The battery life is excellent- 6-7 hours without charging.",
+    "labels": [
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I've had my computer for 2 weeks already and it works perfectly.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "And I may be the only one but I am really liking Windows 8.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The baterry is very longer.",
+    "labels": [
+      {
+        "term": "baterry",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Its size is ideal and the weight is acceptable.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "weight",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I can say that I am fully satisfied with the performance that the computer has supplied.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This laptop has only 2 USB ports, and they are both on the same side.",
+    "labels": [
+      {
+        "term": "USB ports",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It has so much more speed and the screen is very sharp.",
+    "labels": [
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Everything I wanted and everything I needed and the price was great!",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's not inexpensive but the Hardware performance is impressive for a computer this small.",
+    "labels": [
+      {
+        "term": "Hardware performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This thing is awesome, everything always works, everything is always easy to set up, everything is compatible, its literally everything I could ask for.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Keyboard responds well to presses.",
+    "labels": [
+      {
+        "term": "Keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Lastly, Windows 8 is annoying.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Everything is so easy and intuitive to setup or configure.",
+    "labels": [
+      {
+        "term": "setup",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "configure",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Biggest complaint is Windows 8 .",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Only 2 usb ports...seems kind of...limited.",
+    "labels": [
+      {
+        "term": "usb ports",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It has all the expected features and more +plus a wide screen and more than roomy keyboard.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Amazing Performance for anything I throw at it.",
+    "labels": [
+      {
+        "term": "Performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The receiver was full of superlatives for the quality and performance.",
+    "labels": [
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was extremely happy with the OS itself.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The new MBP offers great portability and gives us confidence that we are not going to need to purchase a new laptop in 18 months.",
+    "labels": [
+      {
+        "term": "portability",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The criticism has waned, and now I'd be the first to recommend an Air for truly portable computing.",
+    "labels": [
+      {
+        "term": "portable computing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I would have given it 5 starts was it not for the fact that it had Windows 8",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "MS Office 2011 for Mac is wonderful, well worth it.",
+    "labels": [
+      {
+        "term": "MS Office 2011 for Mac",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "But the performance of Mac Mini is a huge disappointment.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "They don't just look good; they deliver excellent performance.",
+    "labels": [
+      {
+        "term": "look",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I have had it over a year now with out a Glitch of any kind..I love the lit up keys and screen display...this thing is Fast and clear as can be.",
+    "labels": [
+      {
+        "term": "lit up keys",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "screen display",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows.",
+    "labels": [
+      {
+        "term": "Mountain Lion OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "Microsoft Windows",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "However, I can refute that OSX is \"FAST\".",
+    "labels": [
+      {
+        "term": "OSX",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Enjoy using Microsoft Office!",
+    "labels": [
+      {
+        "term": "Microsoft Office",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Incredible graphics and brilliant colors.",
+    "labels": [
+      {
+        "term": "graphics",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "colors",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Built-in apps are purely amazing.",
+    "labels": [
+      {
+        "term": "Built-in apps",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Cons: Screen resolution.",
+    "labels": [
+      {
+        "term": "Screen resolution",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "From the speed to the multi touch gestures this operating system beats Windows easily.",
+    "labels": [
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "Windows",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "multi touch gestures",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I really like the size and I'm a fan of the ACERS.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I opted for the SquareTrade 3-Year Computer Accidental Protection Warranty ($1500-2000) which also support \"accidents\" like drops and spills that are NOT covered by AppleCare.",
+    "labels": [
+      {
+        "term": "SquareTrade 3-Year Computer Accidental Protection Warranty",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "AppleCare",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's light and easy to transport.",
+    "labels": [
+      {
+        "term": "transport",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Once you get past learning how to use the poorly designed Windows 8 Set-Up you may feel frustrated.",
+    "labels": [
+      {
+        "term": "Windows 8 Set-Up",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's been time for a new laptop, and the only debate was which size of the Mac laptops, and whether to spring for the retina display.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "retina display",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The reason why I choose apple MacBook because of their design and the aluminum casing.",
+    "labels": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "aluminum casing",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The aluminum body sure makes it stand out.",
+    "labels": [
+      {
+        "term": "aluminum body",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is very easy to integrate bluetooth devices, and USB devices are recognized almost instantly.",
+    "labels": [
+      {
+        "term": "integrate bluetooth devices",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "USB devices",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "And the fact that Apple is driving the 13\" RMBP with the Intel4000 graphic chip seems underpowered (to me.",
+    "labels": [
+      {
+        "term": "Intel4000 graphic chip",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Apple removed the DVD drive Firewire port (will work with adapter) and put the SDXC slot in a silly position on the back.",
+    "labels": [
+      {
+        "term": "DVD drive Firewire port",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "adapter",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "SDXC slot",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The durability of the laptop will make it worth the money.",
+    "labels": [
+      {
+        "term": "durability",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Well designed and fast.",
+    "labels": [
+      {
+        "term": "designed",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "But I was completely wrong, this computer is UNBELIEVABLE amazing and easy to use.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Exactly as posted plus a great value.",
+    "labels": [
+      {
+        "term": "value",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The specs are pretty good too.",
+    "labels": [
+      {
+        "term": "specs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Apple is unmatched in product quality,aesthetics,craftmanship, and customer service.",
+    "labels": [
+      {
+        "term": "product quality",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "aesthetics",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "craftmanship",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "customer service",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is a great size and amazing windows 8 included!",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "windows 8",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I do not like too much Windows 8.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Startup times are incredibly long: over two minutes.",
+    "labels": [
+      {
+        "term": "Startup times",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Also stunning colors and speedy",
+    "labels": [
+      {
+        "term": "colors",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "great price free shipping what else can i ask for!!",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "shipping",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This mouse is terrific.",
+    "labels": [
+      {
+        "term": "mouse",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is really thick around the battery.",
+    "labels": [
+      {
+        "term": "battery",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "And windows 7 works like a charm.",
+    "labels": [
+      {
+        "term": "windows 7",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": ":) Great product, great price, great delivery, and great service.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "delivery",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "service",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": ":] It arrived so fast and customer service was great.",
+    "labels": [
+      {
+        "term": "customer service",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "tried windows 8 and hated it !!!",
+    "labels": [
+      {
+        "term": "windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Set up was a breeze.",
+    "labels": [
+      {
+        "term": "Set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "But I do NOT like Win8.",
+    "labels": [
+      {
+        "term": "Win8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am still in the process of learning about its features.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I had the same reasons as most PC users: the price, the overbearing restrictions of OSX and lack of support for games.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "OSX",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "support for games",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I wanted it for it's mobility and man, this little bad boy is very nice.",
+    "labels": [
+      {
+        "term": "mobility",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I found the mini to be:Exceptionally easy to set up",
+    "labels": [
+      {
+        "term": "set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Having USB3 is why I bought this Mini.",
+    "labels": [
+      {
+        "term": "USB3",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The sound is nice and loud; I don't have any problems with hearing anything.",
+    "labels": [
+      {
+        "term": "sound",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is very slim, the track pad is very much impressed with me.",
+    "labels": [
+      {
+        "term": "track pad",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The settings are not user-friendly either.",
+    "labels": [
+      {
+        "term": "settings",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Thank goodness for OpenOffice!",
+    "labels": [
+      {
+        "term": "OpenOffice",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Awesome form factor, great battery life, wonderful UX.",
+    "labels": [
+      {
+        "term": "form factor",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "UX",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "i love the keyboard and the screen.",
+    "labels": [
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "However, there are MAJOR issues with the touchpad which render the device nearly useless.",
+    "labels": [
+      {
+        "term": "touchpad",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I've already upgraded o Mavericks and I am impressed with everything about this computer.",
+    "labels": [
+      {
+        "term": "Mavericks",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Not as fast as I would have expect for an i5.",
+    "labels": [
+      {
+        "term": "i5",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "thanks for great service and shipping!",
+    "labels": [
+      {
+        "term": "service",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "shipping",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The performance seems quite good, and built-in applications like iPhoto work great with my phone and camera.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "built-in applications",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "iPhoto",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I did swap out the hard drive for a Samsung 830 SSD which I highly recommend.",
+    "labels": [
+      {
+        "term": "hard drive",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Samsung 830 SSD",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Starts up in a hurry and everything is ready to go.",
+    "labels": [
+      {
+        "term": "Starts up",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Yes, that's a good thing, but it's made from aluminum that scratches easily.",
+    "labels": [
+      {
+        "term": "aluminum",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Quick and has built in virus control.",
+    "labels": [
+      {
+        "term": "built in virus control",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Took a long time trying to decide between one with retina display and one without.",
+    "labels": [
+      {
+        "term": "retina display",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I was also informed that the components of the Mac Book were dirty.",
+    "labels": [
+      {
+        "term": "components",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "the hardware problems have been so bad, i can't wait till it completely dies in 3 years, TOPS!",
+    "labels": [
+      {
+        "term": "hardware",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's so nice that the battery last so long and that this machine has the snow lion!",
+    "labels": [
+      {
+        "term": "battery",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "snow lion",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "HOWEVER I chose two day shipping and it took over a week to arrive.",
+    "labels": [
+      {
+        "term": "shipping",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "it's exactly what i wanted, and it has all the new features and whatnot.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Can you buy any laptop that matches the quality of a MacBook?",
+    "labels": [
+      {
+        "term": "quality",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It feels cheap, the keyboard is not very sensitive.",
+    "labels": [
+      {
+        "term": "keyboard",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Though please note that sometimes it crashes, and the sound quality isnt superb.",
+    "labels": [
+      {
+        "term": "sound quality",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is very easy to navigate even for a novice.",
+    "labels": [
+      {
+        "term": "navigate",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Does everything I need it to, has a wonderful battery life and I couldn't be happier.",
+    "labels": [
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Great Performance and Quality.",
+    "labels": [
+      {
+        "term": "Performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "Quality",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I used windows XP, windows Vista, and Windows 7 extensively.",
+    "labels": [
+      {
+        "term": "windows XP",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "windows Vista",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Windows 7",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I did add a SSD drive and memory",
+    "labels": [
+      {
+        "term": "SSD drive",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "memory",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "On start up it asks endless questions just so itune can sell you more of their products.",
+    "labels": [
+      {
+        "term": "start up",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "itune",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I Have been a Pc user for a very long time now but I will get used to this new OS.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "One more thing, this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC's, also the charging cables are made of the same cheap material as the iPhone/iPod touch cables.",
+    "labels": [
+      {
+        "term": "restore disks",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "charging cables",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "material",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I bought it to my son who uses it for graphic design.",
+    "labels": [
+      {
+        "term": "graphic design",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I never tried any external mics with that iMac.",
+    "labels": [
+      {
+        "term": "external mics",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The new os is great on my macbook pro!",
+    "labels": [
+      {
+        "term": "os",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I have experienced no problems, works as anticipated.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "System is running great.",
+    "labels": [
+      {
+        "term": "System",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Easy to customize setting and even create your own bookmarks.",
+    "labels": [
+      {
+        "term": "customize setting",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "create your own bookmarks",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The MAC Mini, wireless keyboard / mouse and a HDMI cable is all I need to get some real work done.",
+    "labels": [
+      {
+        "term": "wireless keyboard / mouse",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "HDMI cable",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "it has all the features that we expected and the price was good, working well so far.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "working",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I work as a designer and coder and I needed a new buddy to work with, not gaming.",
+    "labels": [
+      {
+        "term": "gaming",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The new operating system makes this computer into a super iPad.",
+    "labels": [
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Easy to set up and go!",
+    "labels": [
+      {
+        "term": "set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I can't believe how quiet the hard drive is and how quick this thing boots up.",
+    "labels": [
+      {
+        "term": "hard drive",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "boots up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only issue came when I tried scanning to the mac.",
+    "labels": [
+      {
+        "term": "scanning",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I think this is about as good as it gets at anything close to this price point.",
+    "labels": [
+      {
+        "term": "price point",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It's just what we were looking for and it works great.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's so quick and responsive that it makes working/surfing on a computer so much more pleasurable!",
+    "labels": [
+      {
+        "term": "working",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "surfing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It works fine, and all the software seems to run pretty well.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "software",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I'm using this computer for word processing, web browsing, some gaming, and I'm learning programming.",
+    "labels": [
+      {
+        "term": "word processing",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "web browsing",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "gaming",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "programming",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "My wife was so excited to open the box, but quickly came to see that it did not function as it should.",
+    "labels": [
+      {
+        "term": "function",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I wanted a computer that was quite, fast, and that had overall great performance.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Apple \"Help\" is a mixed bag.",
+    "labels": [
+      {
+        "term": "Apple \"Help\"",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It suddenly can not work.",
+    "labels": [
+      {
+        "term": "work",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Harddrive was in poor condition, had to replace it.",
+    "labels": [
+      {
+        "term": "Harddrive",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The on/off switch is a bit obscure in the rear corner.",
+    "labels": [
+      {
+        "term": "on/off switch",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "My only complaint is the total lack of instructions that come with the mac mini.",
+    "labels": [
+      {
+        "term": "instructions",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only task that this computer would not be good enough for would be gaming, otherwise the integrated Intel 4000 graphics work well for other tasks.",
+    "labels": [
+      {
+        "term": "gaming",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I use it mostly for content creation (Audio, video, photo editing) and its reliable.",
+    "labels": [
+      {
+        "term": "content creation",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "Audio",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "video",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "photo editing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Screen is bright and gorgeous.",
+    "labels": [
+      {
+        "term": "Screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only solution is to turn the brightness down, etc.",
+    "labels": [
+      {
+        "term": "brightness",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "If you want more information on macs I suggest going to apple.com and heading towards the macbook page for more information on the applications.",
+    "labels": [
+      {
+        "term": "applications",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It is robust, with a friendly use as all Apple products.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is fast and easy to use.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "And the fact that it comes with an i5 processor definitely speeds things up",
+    "labels": [
+      {
+        "term": "i5 processor",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I have been PC for years but this computer is intuitive and its built in features are a great help",
+    "labels": [
+      {
+        "term": "built in features",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Nice screen, keyboard works great!",
+    "labels": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was amazed at how fast the delivery was.",
+    "labels": [
+      {
+        "term": "delivery",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I've installed to it additional SSD and 16Gb RAM.",
+    "labels": [
+      {
+        "term": "SSD",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "16Gb RAM",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The memory was gone and it was not able to be used.",
+    "labels": [
+      {
+        "term": "memory",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It works great and I am so happy I bought it.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the design and ease of use with the keyboard, plenty of ports.",
+    "labels": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "ports",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "it definitely beats my old mac and the service was great.",
+    "labels": [
+      {
+        "term": "service",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Web browsing is very quick with Safari browser.",
+    "labels": [
+      {
+        "term": "Web browsing",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "Safari browser",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the lighted screen at night.",
+    "labels": [
+      {
+        "term": "lighted screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is really easy to use and it is quick to start up.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "start up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I've lived with the crashes and slow operation and restarts.",
+    "labels": [
+      {
+        "term": "operation",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "USB3 Peripherals are noticably less expensive than the ThunderBolt ones.",
+    "labels": [
+      {
+        "term": "USB3 Peripherals",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "ThunderBolt",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "And mine had broke but I sent it in under warranty-no problems.",
+    "labels": [
+      {
+        "term": "warranty",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It's fast, light, and is perfect for media editing, which is mostly why I bought it in the first place.",
+    "labels": [
+      {
+        "term": "media editing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The battery lasts as advertised (give or take 15-20 minutes), and the entire user experience is very elegant.",
+    "labels": [
+      {
+        "term": "battery",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "user experience",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Thanks for the fast shipment and great price.",
+    "labels": [
+      {
+        "term": "shipment",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "!Excelent performance, usability, presentation and time response.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "usability",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "presentation",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "time response",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The smaller size was a bonus because of space restrictions.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I blame the Mac OS.",
+    "labels": [
+      {
+        "term": "Mac OS",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "In fact I still use manyLegacy programs (Appleworks, FileMaker Pro, Quicken, Photoshop etc)!",
+    "labels": [
+      {
+        "term": "Legacy programs",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Appleworks",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "FileMaker Pro",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Quicken",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Photoshop",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the operating system.",
+    "labels": [
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I love the form factor.",
+    "labels": [
+      {
+        "term": "form factor",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's fast at loading the internet.",
+    "labels": [
+      {
+        "term": "loading the internet",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "So much faster and sleeker looking.",
+    "labels": [
+      {
+        "term": "looking",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Unfortunately, it runs XP and Microsoft is dropping support next April.",
+    "labels": [
+      {
+        "term": "XP",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "support",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "First off, I really do like my MBP... once used to the OS it is pretty easy to get around, and the overall build is great... eg the keyboard is one of the best to type on.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "overall build",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "keyboard",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is made of such solid construction and since I have never had a Mac using my iPhone helped me get used to the system a bit.",
+    "labels": [
+      {
+        "term": "construction",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "system",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Very nice unibody construction.",
+    "labels": [
+      {
+        "term": "unibody construction",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This Macbook Pro is fast, powerful, and runs super quiet and cool.",
+    "labels": [
+      {
+        "term": "runs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's ok but doesn't have a disk drive which I didn't know until after I bought it.",
+    "labels": [
+      {
+        "term": "disk drive",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "There is no HDMI receptacle, nor is there an SD card slot located anywhere on the device.",
+    "labels": [
+      {
+        "term": "HDMI receptacle",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "SD card slot",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It came in brand new and works perfectly.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It shouldn't happen like that, I don't have any design app open or anything.",
+    "labels": [
+      {
+        "term": "design app",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "MY TRACKPAD IS NOT WORKING.",
+    "labels": [
+      {
+        "term": "TRACKPAD",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It looks and feels solid, with a flawless finish.",
+    "labels": [
+      {
+        "term": "finish",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "looks",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "feels",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Price was higher when purchased on MAC when compared to price showing on PC when I bought this product.",
+    "labels": [
+      {
+        "term": "Price",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Then the system would many times not power down without a forced power-off.",
+    "labels": [
+      {
+        "term": "system",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "power down",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The configuration is perfect for my needs.",
+    "labels": [
+      {
+        "term": "configuration",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "and the speakers is the worst ever.",
+    "labels": [
+      {
+        "term": "speakers",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Its the best, its got the looks, super easy to use and love all you can do with the trackpad!..",
+    "labels": [
+      {
+        "term": "looks",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "trackpad",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Web surfuring is smooth and seamless.",
+    "labels": [
+      {
+        "term": "Web surfuring",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I'm overall pleased with the interface and the portability of this product.",
+    "labels": [
+      {
+        "term": "interface",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "portability",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This item is a beautiful piece, it works well, it is easy to carry and handle.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "carry",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "handle",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It was also suffering from hardware (keyboard) issues, relatively slow performance and shortening battery lifetime.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "battery lifetime",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "hardware (keyboard)",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Runs good and does the job, can't complain about that!",
+    "labels": [
+      {
+        "term": "Runs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's silent and has a very small footprint on my desk.",
+    "labels": [
+      {
+        "term": "footprint",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The exterior is absolutely gorgeous.",
+    "labels": [
+      {
+        "term": "exterior",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It has a very high performance, just for what I needed for.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset.",
+    "labels": [
+      {
+        "term": "intel 4000 graphics chipset",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "design",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "OSX Mountain Lion  soon to upgrade to Mavericks.",
+    "labels": [
+      {
+        "term": "OSX Mountain Lion",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Mavericks",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I just bought the new MacBook Pro, the 13\" model, and I can't believe Apple keeps making the same mistake with regard to USB ports.",
+    "labels": [
+      {
+        "term": "USB ports",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It wakes in less than a second when I open the lid.",
+    "labels": [
+      {
+        "term": "lid",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "wakes",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It is the perfect size and speed for me.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "THE CUSTOMER SERVICE IS TERRIFIC!!",
+    "labels": [
+      {
+        "term": "CUSTOMER SERVICE",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "My last laptop was a 17\" ASUS gaming machine, which performed admirably, but having since built my own desktop and really settling into the college life, I found myself wanting something smaller and less cumbersome, not to mention that the ASUS had been slowly developing problems ever since I bought it about 4 years ago.",
+    "labels": [
+      {
+        "term": "performed",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "However, it did not have any scratches, ZERO battery cycle count (pretty surprised), and all the hardware seemed to be working perfectly.",
+    "labels": [
+      {
+        "term": "battery cycle count",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "hardware",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "After fumbling around with the OS I started searching the internet for a fix and found a number of forums on fixing the issue.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "And as for all the fancy finger swipes -- I just gave up and attached a mouse.",
+    "labels": [
+      {
+        "term": "finger swipes",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "mouse",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I needed a laptop with big storage, a nice screen and fast so I can photoshop without any problem.",
+    "labels": [
+      {
+        "term": "storage",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "screen",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "photoshop",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I like coming back to Mac OS but this laptop is lacking in speaker quality compared to my $400  old HP laptop.",
+    "labels": [
+      {
+        "term": "Mac OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "speaker quality",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Shipped very quickly and safely.",
+    "labels": [
+      {
+        "term": "Shipped",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The thunderbolt port is awesome!",
+    "labels": [
+      {
+        "term": "thunderbolt port",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The performance is definitely superior to any computer I've ever put my hands on.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's great for streaming video and other entertainment uses.",
+    "labels": [
+      {
+        "term": "streaming video",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "entertainment uses",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the design and its features but there are somethings I think needs to be improved.",
+    "labels": [
+      {
+        "term": "design",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "There were small problems with Mac office.",
+    "labels": [
+      {
+        "term": "Mac office",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I understand I should call Apple Tech Support about any variables(which is my purpose of writing this con) as variables could be a bigger future problem.",
+    "labels": [
+      {
+        "term": "Apple Tech Support",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I ordered my 2012 mac mini after being disappointed with spec of the new 27\" Imacs.",
+    "labels": [
+      {
+        "term": "spec",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It still works and it's extremely user friendly, so I would recommend it for new computer user and also for those who are just looking for a more efficient way to do things",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Its fast, easy to use and it looks great.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "looks",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "(but Office can be purchased) IF I ever need a laptop again I am for sure purchasing another Toshiba!!",
+    "labels": [
+      {
+        "term": "Office",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I haven't tried the one with retina display... Maybe in the future.",
+    "labels": [
+      {
+        "term": "retina display",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Performance is much much better on the Pro, especially if you install an SSD on it.",
+    "labels": [
+      {
+        "term": "Performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "SSD",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Note, however, that any existing MagSafe accessories you have will not work with the MagSafe 2 connection.",
+    "labels": [
+      {
+        "term": "MagSafe accessories",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "MagSafe 2 connection",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only thing I dislike is the touchpad, alot of the times its unresponsive and does things I dont want it too, I would recommend using a mouse with it.",
+    "labels": [
+      {
+        "term": "touchpad",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "mouse",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Mac mini is about 8x smaller than my old computer which is a huge bonus and runs very quiet, actually the fans aren't audible unlike my old pc",
+    "labels": [
+      {
+        "term": "runs",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "fans",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "MAYBE The Mac OS improvement were not The product they Want to offer.",
+    "labels": [
+      {
+        "term": "Mac OS",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I thought the transition would be difficult at best and would take some time to fully familiarize myself with the new Mac ecosystem.",
+    "labels": [
+      {
+        "term": "Mac ecosystem",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's absolutely wonderful and worth the price!",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am please with the products ease of use; out of the box ready; appearance and functionality.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "appearance",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "functionality",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Perfect for all my graphic design classes I'm taking this year in college :-)",
+    "labels": [
+      {
+        "term": "graphic design",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I will not be using that slot again.",
+    "labels": [
+      {
+        "term": "slot",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The OS is fast and fluid, everything is organized and it's just beautiful.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "They are simpler to use.",
+    "labels": [
+      {
+        "term": "use",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "!so nice .. stable .. fast .. now i got my SSD !",
+    "labels": [
+      {
+        "term": "SSD",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Also, in using the built-in camera, my voice recording for my vlog sounds like the interplanetary transmissions in the \"Star Wars\" saga.",
+    "labels": [
+      {
+        "term": "built-in camera",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "voice recording",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I love the quick start up.",
+    "labels": [
+      {
+        "term": "start up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "You just cannot beat the functionality of an Apple device.",
+    "labels": [
+      {
+        "term": "functionality",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Yet my mac continues to function properly.",
+    "labels": [
+      {
+        "term": "function",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Graphics are much improved.",
+    "labels": [
+      {
+        "term": "Graphics",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Here are the things that made me confident with my purchase:Build Quality - Seriously, you can't beat a unibody construction.",
+    "labels": [
+      {
+        "term": "Build Quality",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "unibody construction",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It provides much more flexibility for connectivity.",
+    "labels": [
+      {
+        "term": "flexibility for connectivity",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I want the portability of a tablet, without the limitations of a tablet and that's where this laptop comes into play.",
+    "labels": [
+      {
+        "term": "portability",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Mac tutorials do help.",
+    "labels": [
+      {
+        "term": "Mac tutorials",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The technical support was not helpful as well.",
+    "labels": [
+      {
+        "term": "technical support",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I got the new adapter and there was no change.",
+    "labels": [
+      {
+        "term": "adapter",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "so i called technical support.",
+    "labels": [
+      {
+        "term": "technical support",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Came with iPhoto and garage band already loaded.",
+    "labels": [
+      {
+        "term": "iPhoto",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "garage band",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Logic board utterly fried, cried, and laid down and died.",
+    "labels": [
+      {
+        "term": "Logic board",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The sound was crappy even when you turn up the volume still the same results.",
+    "labels": [
+      {
+        "term": "sound",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "volume",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "OSX Lion is a great performer..extremely fast and reliable.",
+    "labels": [
+      {
+        "term": "OSX Lion",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Having heard from friends and family about how reliable a Mac product is, I never expected to have an application crash within the first month, but I did.",
+    "labels": [
+      {
+        "term": "application",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Macbook pro's physical form is wonderful.",
+    "labels": [
+      {
+        "term": "physical form",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Mini's body hasn't changed since late 2010- and for a good reason.",
+    "labels": [
+      {
+        "term": "body",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The unibody construction really does feel lot more solid than Apple's previous laptops.",
+    "labels": [
+      {
+        "term": "unibody construction",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "3D rendering slows it down considerably.",
+    "labels": [
+      {
+        "term": "3D rendering",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Got this Mac Mini with OS X Mountain Lion for my wife.",
+    "labels": [
+      {
+        "term": "OS X Mountain Lion",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "fast, great screen, beautiful apps for a laptop;priced at 1100 on the apple website;amazon had it for 1098+ tax -  plus i had a 10% off coupon from amazon-cost me 998 plus tax- 1070- OTD!",
+    "labels": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "apps",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "priced",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "cost",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "12.44 seconds to boot.",
+    "labels": [
+      {
+        "term": "boot",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "All the ports are much needed since this is my main computer.",
+    "labels": [
+      {
+        "term": "ports",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Like New condition of the iMac MC309LL/A on Amazon is at $900+ level only, and it is a Quad-Core 2.5 GHz CPU (similar to the $799 Mini), with Radeon HD 6750M 512MB graphic card (this mini is integrated Intel 4000 card), and it even comes with wireless Apple Keyboard and Mouse, all put together in neat and nice package.",
+    "labels": [
+      {
+        "term": "Quad-Core 2.5 GHz CPU",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Radeon HD 6750M 512MB graphic card",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "integrated Intel 4000 card",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "wireless Apple Keyboard and Mouse",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "package",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Put a cover on it and is a little better but that is my only complaint.",
+    "labels": [
+      {
+        "term": "cover",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Within a few hours I was using the gestures unconsciously.",
+    "labels": [
+      {
+        "term": "gestures",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This mac does come with an extender cable and I'm using mine right now hoping the cable will stay nice for the many years I plan on using this mac.",
+    "labels": [
+      {
+        "term": "extender cable",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "cable",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The 2.9ghz dual-core i7 chip really out does itself.",
+    "labels": [
+      {
+        "term": "2.9ghz dual-core i7 chip",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is pretty snappy and starts up in about 30 seconds which is good enough for me.",
+    "labels": [
+      {
+        "term": "starts up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Not sure on Windows 8.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "My one complaint is that there was no internal CD drive.",
+    "labels": [
+      {
+        "term": "internal CD drive",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This newer netbook has no hard drive or network lights.",
+    "labels": [
+      {
+        "term": "hard drive",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "network lights",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was having a though time deciding between the 13\" MacBook Air or the MacBook Pro 13\" (Both baseline models, priced at 1,200 $ retail)",
+    "labels": [
+      {
+        "term": "priced",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Not too expense and has enough storage for most users and many ports.",
+    "labels": [
+      {
+        "term": "storage",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "ports",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The audio volume is quite low and virtually unusable in a room with any background activity.",
+    "labels": [
+      {
+        "term": "audio volume",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It is lightweight and the perfect size to carry to class.",
+    "labels": [
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was given a demonstration of Windows 8.",
+    "labels": [
+      {
+        "term": "Windows 8",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The MBP is beautiful has many wonderful capabilities.",
+    "labels": [
+      {
+        "term": "capabilities",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I thought that it will be fine, if i do some settings.",
+    "labels": [
+      {
+        "term": "settings",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Runs very smoothly.",
+    "labels": [
+      {
+        "term": "Runs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Boot-up slowed significantly after all Windows updates were installed.",
+    "labels": [
+      {
+        "term": "Boot-up",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "Windows updates",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "More likely it will require replacing the logic board once they admit they have a problem and come up with a solution.",
+    "labels": [
+      {
+        "term": "logic board",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It was important that it was powerful enough to do all of the tasks he needed on the internet, word processing, graphic design and gaming.",
+    "labels": [
+      {
+        "term": "internet",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "word processing",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "graphic design",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "gaming",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the Mini Mac it was easy to setup and install, but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu.",
+    "labels": [
+      {
+        "term": "setup",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "install",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "tutorial",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "features",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "right mouse click menu",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Runs real quick.",
+    "labels": [
+      {
+        "term": "Runs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Buy the separate RAM memory and you will have a rocket!",
+    "labels": [
+      {
+        "term": "RAM memory",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Since the machine's slim profile is critical to me, that was a problem.",
+    "labels": [
+      {
+        "term": "profile",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "WiFi capability, disk drive and multiple USB ports to connect scale and printers was all that was required.",
+    "labels": [
+      {
+        "term": "disk drive",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "USB ports",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "WiFi capability",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The SD card reader is slightly recessed and upside down (the nail slot on the card cannot be accessed), if this was a self ejecting slot this would not be an issue, but its not.",
+    "labels": [
+      {
+        "term": "SD card reader",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "nail slot on the card",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "slot",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Soft touch, anodized aluminum with laser cut precision and no flaws.",
+    "labels": [
+      {
+        "term": "touch",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "anodized aluminum",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Simple details, crafted aluminium and real glass make this laptop blow away the other plastic ridden, bulky sticker filled laptops.",
+    "labels": [
+      {
+        "term": "aluminium",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "glass",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "First of all yes this is a mac and it has that nice brushed aluminum .",
+    "labels": [
+      {
+        "term": "aluminum",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "After all was said and done, I essentially used that $450 savings to buy 16GB of RAM, TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive.",
+    "labels": [
+      {
+        "term": "16GB of RAM",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Seagate Momentus XT hybrid drives",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "OWC upgrade kit",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "hard drive",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The Dell Inspiron is fast and has a number pad on the keyboard, which I miss on my Apple laptops.",
+    "labels": [
+      {
+        "term": "number pad on the keyboard",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I was concerned that the downgrade to the regular hard drive would make it unacceptably slow but I need not have worried - this machine is the fastest I have ever owned...",
+    "labels": [
+      {
+        "term": "regular hard drive",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "This one still has the CD slot.",
+    "labels": [
+      {
+        "term": "CD slot",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "No HDMI port.",
+    "labels": [
+      {
+        "term": "HDMI port",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I had to install Mountain Lion and it took a good two hours.",
+    "labels": [
+      {
+        "term": "install Mountain Lion",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Customization on mac is impossible.",
+    "labels": [
+      {
+        "term": "Customization",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am replacing the HD with a Micron SSD soon.",
+    "labels": [
+      {
+        "term": "HD",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Micron SSD",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Plus two finger clicking as a replacement for the right click button is surprisingly intuitive.",
+    "labels": [
+      {
+        "term": "two finger clicking",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "right click button",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The SuperDrive is quiet.",
+    "labels": [
+      {
+        "term": "SuperDrive",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The power plug has to be connected to the power adaptor to charge the battery but won't stay connected.",
+    "labels": [
+      {
+        "term": "power plug",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "power adaptor",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "battery",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The battery was completely dead, in fact it had grown about a quarter inch thick lump on the underside.",
+    "labels": [
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "if yo like practicality this is the laptop for you.",
+    "labels": [
+      {
+        "term": "practicality",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The OS is great.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I tried several monitors and several HDMI cables and this was the case each time.",
+    "labels": [
+      {
+        "term": "monitors",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "HDMI cables",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "CONS: Price is a bit ridiculous, kinda heavy.",
+    "labels": [
+      {
+        "term": "Price",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The troubleshooting said it was the AC adaptor so we ordered a new one.",
+    "labels": [
+      {
+        "term": "AC adaptor",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Fan only comes on when you are playing a game.",
+    "labels": [
+      {
+        "term": "Fan",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "playing a game",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Which it did not have, only 3 USB 2 ports.",
+    "labels": [
+      {
+        "term": "USB 2 ports",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "No startup disk was not included but that may be my fault.",
+    "labels": [
+      {
+        "term": "startup disk",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "There is no \"tools\" menu.",
+    "labels": [
+      {
+        "term": "\"tools\" menu",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It is very fast and has everything that I need except for a word program.",
+    "labels": [
+      {
+        "term": "word program",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Needs a CD/DVD drive and a bigger power switch.",
+    "labels": [
+      {
+        "term": "CD/DVD drive",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "power switch",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "My laptop with Windows 7 crashed and I did not want Windows 8.",
+    "labels": [
+      {
+        "term": "Windows 7",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "Windows 8",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Easy to install also small to leave anywhere at your bedroom also very easy to configure for ADSl cable or wifi.",
+    "labels": [
+      {
+        "term": "install",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "configure for ADSl cable or wifi",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Nice packing.",
+    "labels": [
+      {
+        "term": "packing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I switched to this because I wanted something different, even though I miss windows.",
+    "labels": [
+      {
+        "term": "windows",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Apple no longer includes iDVD with the computer and furthermore, Apple doesn't even offer it anymore!",
+    "labels": [
+      {
+        "term": "iDVD",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I also wanted Windows 7, which this one has.",
+    "labels": [
+      {
+        "term": "Windows 7",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "At first, I feel a little bit uncomfortable in using the Mac system.",
+    "labels": [
+      {
+        "term": "Mac system",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am used to computers with windows so I am having a little difficulty finding my way around.",
+    "labels": [
+      {
+        "term": "windows",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "It just works out of the box and you have a lot of cool software included with the OS.",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "software",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "OS",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "its as advertised on here..... it works great and is not a waste of money!",
+    "labels": [
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Runs like a champ.....",
+    "labels": [
+      {
+        "term": "Runs",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Premium price for the OS more than anything else.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "OS",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was a little concerned about the touch pad based on reviews, but I've found it fine to work with.",
+    "labels": [
+      {
+        "term": "touch pad",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The sound as mentioned earlier isn't the best, but it can be solved with headphones.",
+    "labels": [
+      {
+        "term": "headphones",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "However, the experience was great since the OS does not become unstable and the application will simply shutdown and reopen.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "application",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "If you ask me, for this price it should be included.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The battery is not as shown in the product photos.",
+    "labels": [
+      {
+        "term": "battery",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Shipping was quick and product described was the product sent and so much more...",
+    "labels": [
+      {
+        "term": "Shipping",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "the retina display display make pictures i took years ago jaw dropping.",
+    "labels": [
+      {
+        "term": "retina display display",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The Mac Mini is probably the simplest example of compact computing out there.",
+    "labels": [
+      {
+        "term": "compact computing",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Instead, I'll focus more on the actual performance and feature set of the hardware itself so you can make an educated decision on which Mac to buy.",
+    "labels": [
+      {
+        "term": "performance and feature set of the hardware",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Other ports include FireWire 800, Gigabit Ethernet, MagSafe port, Microphone jack.",
+    "labels": [
+      {
+        "term": "ports",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "FireWire 800",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Gigabit Ethernet",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "MagSafe port",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Microphone jack",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Additionally, there is barely a ventilation system in the computer, and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot, and in fact impossible to keep on lap.",
+    "labels": [
+      {
+        "term": "ventilation system",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "watching videos",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "playing steam games",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Chatting with Acer support, I was advised the problem was corrupted operating system files.",
+    "labels": [
+      {
+        "term": "Acer support",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "operating system files",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's been a couple weeks since the purchase and I'm struggle with finding the correct keys (but that was expected).",
+    "labels": [
+      {
+        "term": "keys",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Many people complain about the new OS, and it's urgent for Apple to fix it asap!",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Now that I have upgraded to Lion I am much happier about MAC OS and have just bought an iMac for office.",
+    "labels": [
+      {
+        "term": "Lion",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "MAC OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "User upgradeable RAM and HDD.",
+    "labels": [
+      {
+        "term": "RAM",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "HDD",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "But I wanted the Pro for the CD/DVD player.",
+    "labels": [
+      {
+        "term": "CD/DVD player",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I was a little worry at first because I don't have a lot of experience with os.x and windows has always been second nature to me after many years of using windows.",
+    "labels": [
+      {
+        "term": "os.x",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "windows",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "windows",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "With the softwares supporting the use of other OS makes it much better.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "softwares",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I then upgraded to Mac OS X 10.8 \"Mountain Lion\".",
+    "labels": [
+      {
+        "term": "Mac OS X 10.8 \"Mountain Lion\"",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I was considering buying the Air, but in reality, this one has a more powerful performance and seems much more convenient, even though it's about .20 inch thicker and 2 lbs heavier.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "At home and the office it gets plugged into an external 24\" LCD screen, so built in screen size is not terribly important.",
+    "labels": [
+      {
+        "term": "built in screen size",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "external 24\" LCD screen",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Just beware no DVD slot so when I went to install software I had on CD I couldn't.",
+    "labels": [
+      {
+        "term": "install software",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "DVD slot",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I bought it to be able to dedicate a small, portable laptop to my writing and was surprised to learn that I needed to buy a word processing program to do so.",
+    "labels": [
+      {
+        "term": "word processing program",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "This version of MacBook Pro runs on a third-generation CPU (\"Ivy Bridge\"), not the latest fourth-generation Haswell CPU the 2013 version has.",
+    "labels": [
+      {
+        "term": "third-generation CPU (\"Ivy Bridge\")",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "fourth-generation Haswell CPU",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "No Cd Rom in the new version there's no way I'm spending that kind of money on something has less features than the older version.",
+    "labels": [
+      {
+        "term": "Cd Rom",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "features",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "the volume is really low to low for a laptopwas not expectin t volume to be so lowan i hate that about this computer",
+    "labels": [
+      {
+        "term": "volume",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "volume",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "and its not hard to accidentally bang it against something so i recommend getting a case to protect it.",
+    "labels": [
+      {
+        "term": "case",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I got this at an amazing price from Amazon and it arrived just in time.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Every time I log into the system after a few hours, there is this endlessly frustrating process that I have to go through.",
+    "labels": [
+      {
+        "term": "log into the system",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Put a SSD and use a 21\" LED screen, this set up is silky smooth!",
+    "labels": [
+      {
+        "term": "21\" LED screen",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "SSD",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "set up",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The case is now slightly larger than the previous generation, but the lack of an external power supply justifies the small increase in size.",
+    "labels": [
+      {
+        "term": "case",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "external power supply",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I had to buy a wireless mouse to go with it, as I am old school and hate the pad, but knew that before I bought it, now it works great, need to get adjusted to the key board, as I am used to a bigger one and pounding.",
+    "labels": [
+      {
+        "term": "wireless mouse",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "pad",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "works",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "key board",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "When considering a Mac, look at the total cost of ownership and not just the initial price tag.",
+    "labels": [
+      {
+        "term": "cost of ownership",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "price tag",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "Has all the other features I wanted including a VGA port, HDMI, ethernet and 3 USB ports.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "VGA port",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "HDMI",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "ethernet",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "USB ports",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only thing I dislike about this laptop are the rubber pads found on the bottom of the computer for grip.",
+    "labels": [
+      {
+        "term": "rubber pads",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It's a decent computer for the price and hopefully it will last a long time.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The nicest  part is the low heat output and ultra quiet operation.",
+    "labels": [
+      {
+        "term": "heat output",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "operation",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I will upgrade the ram myself (because with this model you can you can do it) later on.",
+    "labels": [
+      {
+        "term": "upgrade the ram",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The price is 200 dollars down.",
+    "labels": [
+      {
+        "term": "price",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "this Mac Mini does not have a built-in mic, and it would seem that its Mac OS 10.9 does not handle external microphones properly.",
+    "labels": [
+      {
+        "term": "built-in mic",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "Mac OS 10.9",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "external microphones",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC.",
+    "labels": [
+      {
+        "term": "features",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "shortcuts",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Wasn't sure if I was going to like it much less love it so I went to a local best buy and played around with the IOS system on a Mac Pro and it was totally unique and different.",
+    "labels": [
+      {
+        "term": "IOS system",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "air has higher resolution but the fonts are small.",
+    "labels": [
+      {
+        "term": "resolution",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "fonts",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "working with Mac is so much easier, so many cool features.",
+    "labels": [
+      {
+        "term": "working",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "features",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I like the brightness and adjustments.",
+    "labels": [
+      {
+        "term": "brightness",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "adjustments",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I only wish this mac had a CD/DVD player built in.",
+    "labels": [
+      {
+        "term": "CD/DVD player",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only thing I miss is that my old Alienware laptop had backlit keys.",
+    "labels": [
+      {
+        "term": "backlit keys",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The only thing I miss are the \"Home/End\" type keys and other things that I grew accustomed to after so long.",
+    "labels": [
+      {
+        "term": "\"Home/End\" type keys",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "So happy with this purchase, I just wish it came with Microsoft Word.",
+    "labels": [
+      {
+        "term": "Microsoft Word",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It has enough memory and speed to run my business with all the flexibility that comes with a laptop.",
+    "labels": [
+      {
+        "term": "memory",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "flexibility",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The speed, the simplicity, the design.. it is lightyears ahead of any PC I have ever owned.",
+    "labels": [
+      {
+        "term": "speed",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "simplicity",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "design",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "The battery life is excellent, the display is excellent, and downloading apps is a  breeze.",
+    "labels": [
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "display",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "downloading apps",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The screen, the software and the smoothness of the operating system.",
+    "labels": [
+      {
+        "term": "screen",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "software",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "i have dropped mine a couple times with only a slim plastic case covering it.",
+    "labels": [
+      {
+        "term": "slim plastic case",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I also made a recovery USB stick.",
+    "labels": [
+      {
+        "term": "recovery USB stick",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "But with this laptop, the bass is very weak and the sound comes out sounding tinny.",
+    "labels": [
+      {
+        "term": "bass",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "sound",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The built quality is really good, I was so Happy and excited about this Product.",
+    "labels": [
+      {
+        "term": "built quality",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I am loving the fast performance also.",
+    "labels": [
+      {
+        "term": "performance",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Further, this Mac Mini has a sloppy Bluetooth interface (courtesy of the Mac OS) and the range is poor.",
+    "labels": [
+      {
+        "term": "Bluetooth interface",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "Mac OS",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "range",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "If you start on the far right side and scroll to your left the start menu will automatically come up.",
+    "labels": [
+      {
+        "term": "start menu",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "My only gripe would be the need to add more RAM.",
+    "labels": [
+      {
+        "term": "RAM",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Fine if you have a touch screen.",
+    "labels": [
+      {
+        "term": "touch screen",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "As far as user type - I dabble in everything from games (WoW) to Photoshop, but nothing professionally.",
+    "labels": [
+      {
+        "term": "games",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "Photoshop",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I re-seated the \"WLAN\" card inside and re-installed the LAN device drivers.",
+    "labels": [
+      {
+        "term": "\"WLAN\" card",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "LAN device drivers",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "This by far beats any computer out on the market today built well, battery life AMAZING.",
+    "labels": [
+      {
+        "term": "built",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "battery life",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The OS is easy, and offers all kinds of surprises.",
+    "labels": [
+      {
+        "term": "OS",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I had to get Apple Customer Support to correct the problem.",
+    "labels": [
+      {
+        "term": "Apple Customer Support",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "A veryimportant feature is Firewire 800 which in my experience works better then USB3 (in PC enabled with USB3)I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7.",
+    "labels": [
+      {
+        "term": "Firewire 800",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "USB3",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "USB3",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "MAC OS",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "Windows 7",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I like iTunes, the apparent security, the Mini form factor, all the nice graphics stuff.",
+    "labels": [
+      {
+        "term": "iTunes",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "security",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "Mini form factor",
+        "polarity": "positive",
+        "expression": "implicit"
+      },
+      {
+        "term": "graphics stuff",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "The first time I used the card reader it took half an hour and a pair of tweezers to remove the card.",
+    "labels": [
+      {
+        "term": "card reader",
+        "polarity": "negative",
+        "expression": "implicit"
+      },
+      {
+        "term": "remove the card",
+        "polarity": "negative",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "After replacing the spinning hard disk with an ssd drive, my mac is just flying.",
+    "labels": [
+      {
+        "term": "spinning hard disk",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "ssd drive",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I know some people complained about HDMI issues but they released a firmware patch to address that issue.",
+    "labels": [
+      {
+        "term": "HDMI",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "firmware patch",
+        "polarity": "neutral",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "With the needs of a professional photographer I generally need to keep up with the best specs.",
+    "labels": [
+      {
+        "term": "specs",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "packing and everything was perfect",
+    "labels": [
+      {
+        "term": "packing",
+        "polarity": "positive",
+        "expression": "implicit"
+      }
+    ]
+  },
+  {
+    "text": "I called Toshiba where I gave them the serial number and they informed me that they were having issues with the mother boards.",
+    "labels": [
+      {
+        "term": "mother boards",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I seem to be having repeat problems as the Mother Board in this one is diagnosed as faulty, related to the graphics card.",
+    "labels": [
+      {
+        "term": "Mother Board",
+        "polarity": "negative",
+        "expression": "explicit"
+      },
+      {
+        "term": "graphics card",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "It also comes with 4G of RAM but if you're like me you want to max that out so I immediately put 8G of RAM in her and I've never used a computer that performs better.",
+    "labels": [
+      {
+        "term": "4G of RAM",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "8G of RAM",
+        "polarity": "neutral",
+        "expression": "implicit"
+      },
+      {
+        "term": "performs",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This computer is also awesome for my sons virtual home schooling.",
+    "labels": [
+      {
+        "term": "virtual home schooling",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Cost is more as compared to other brands.",
+    "labels": [
+      {
+        "term": "Cost",
+        "polarity": "negative",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "also...- excellent operating system- size and weight for optimal mobility- excellent durability of the battery- the functions provided by the trackpad is unmatched by any other brand-",
+    "labels": [
+      {
+        "term": "operating system",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "size",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "weight",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "mobility",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "durability of the battery",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "functions provided by the trackpad",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "This hardware seems to be better than the iMac in that it isn't $1400 and smaller.",
+    "labels": [
+      {
+        "term": "hardware",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "I've had it for about 2 months now and found no issues with software or updates.",
+    "labels": [
+      {
+        "term": "software",
+        "polarity": "neutral",
+        "expression": "explicit"
+      },
+      {
+        "term": "updates",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "the latest version does not have a disc drive.",
+    "labels": [
+      {
+        "term": "disc drive",
+        "polarity": "neutral",
+        "expression": "explicit"
+      }
+    ]
+  },
+  {
+    "text": "Screen - although some people might complain about low res which I think is ridiculous.",
+    "labels": [
+      {
+        "term": "Screen",
+        "polarity": "positive",
+        "expression": "explicit"
+      },
+      {
+        "term": "res",
+        "polarity": "positive",
+        "expression": "explicit"
+      }
+    ]
+  }
+]
